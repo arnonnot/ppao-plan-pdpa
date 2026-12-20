@@ -15,7 +15,6 @@
       --text-secondary: #3a3a3c;
       --text-muted: #86868b;
       --accent: #0063c7;
-      --accent-soft: #eef5fc;
       --border: rgba(0, 0, 0, 0.07);
       --shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
       --radius-lg: 20px;
@@ -54,17 +53,6 @@
       padding: 8px;
     }
 
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 5px 14px;
-      border-radius: 999px;
-      margin-bottom: 12px;
-    }
-
     .hero h1 {
       font-size: clamp(22px, 4.5vw, 28px);
       font-weight: 700;
@@ -85,48 +73,6 @@
       color: var(--text-muted);
     }
 
-    /* Table of Contents */
-    .toc-card {
-      background: var(--surface);
-      border-radius: var(--radius-lg);
-      padding: 16px 20px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-    }
-
-    .toc-title {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-muted);
-      letter-spacing: 0.4px;
-      margin-bottom: 10px;
-    }
-
-    .toc-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      list-style: none;
-    }
-
-    .toc-list a {
-      display: inline-block;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--text-secondary);
-      background: var(--bg);
-      padding: 5px 13px;
-      border-radius: 999px;
-      transition: all 0.2s ease;
-    }
-
-    .toc-list a:hover {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
     /* Main Document Card */
     .card {
       background: var(--surface);
@@ -145,7 +91,6 @@
 
     .section-block {
       margin-bottom: 20px;
-      scroll-margin-top: 24px;
     }
 
     .section-block:last-child {
@@ -206,6 +151,15 @@
       color: var(--text-secondary);
     }
 
+    .contact-value a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+
     /* Footer */
     footer {
       text-align: center;
@@ -237,16 +191,6 @@
       ul.doc-list {
         margin-left: 2.2em;
       }
-      .toc-list {
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        padding-bottom: 4px;
-        -webkit-overflow-scrolling: touch;
-      }
-      .toc-list a {
-        white-space: nowrap;
-        font-size: 13px;
-      }
       .contact-label {
         min-width: 100%;
       }
@@ -257,25 +201,10 @@
   <div class="container">
     <!-- Header -->
     <header class="hero">
-      <div class="badge">PPAO-Plan • PDPA</div>
       <h1>ประกาศความเป็นส่วนตัว (Privacy Notice)</h1>
       <div class="subtitle">ระบบสารสนเทศเพื่อการบริหารโครงการ องค์การบริหารส่วนจังหวัดภูเก็ต (PPAO-Plan)</div>
       <div class="updated-date">ประกาศ ณ วันที่ 20 ธันวาคม 2569</div>
     </header>
-
-    <!-- Table of Contents -->
-    <nav class="toc-card" aria-label="สารบัญ">
-      <div class="toc-title">สารบัญหัวข้อ</div>
-      <ul class="toc-list">
-        <li><a href="#sec-1">1. กลุ่มผู้ใช้งาน</a></li>
-        <li><a href="#sec-2">2. ข้อมูลที่จัดเก็บ</a></li>
-        <li><a href="#sec-3">3. วัตถุประสงค์</a></li>
-        <li><a href="#sec-4">4. การจัดเก็บและเปิดเผย</a></li>
-        <li><a href="#sec-5">5. ระยะเวลาจัดเก็บ</a></li>
-        <li><a href="#sec-6">6. สิทธิของเจ้าของข้อมูล</a></li>
-        <li><a href="#sec-7">7. ช่องทางติดต่อ</a></li>
-      </ul>
-    </nav>
 
     <!-- Main Document -->
     <main class="card">
@@ -283,13 +212,13 @@
         องค์การบริหารส่วนจังหวัดภูเก็ต (ซึ่งต่อไปนี้เรียกว่า <strong>"หน่วยงาน"</strong>) ให้ความสำคัญกับการคุ้มครองข้อมูลส่วนบุคคลของบุคลากรผู้ใช้งานระบบสารสนเทศเพื่อการบริหารโครงการ (PPAO-Plan) จึงได้จัดทำประกาศความเป็นส่วนตัวฉบับนี้ขึ้น เพื่อแจ้งให้ท่านทราบถึงรายละเอียดการเก็บรวบรวม ใช้ และเปิดเผยข้อมูลส่วนบุคคลตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562
       </p>
 
-      <div id="sec-1" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">1. กลุ่มผู้ใช้งานที่อยู่ภายใต้ประกาศนี้</span> ประกาศฉบับนี้ใช้บังคับกับ <strong>บุคลากรภายในสังกัดองค์การบริหารส่วนจังหวัดภูเก็ต</strong> ที่ได้รับสิทธิเข้าใช้งานระบบ PPAO-Plan เท่านั้น
         </p>
       </div>
 
-      <div id="sec-2" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">2. ข้อมูลส่วนบุคคลที่เก็บรวบรวม</span> หน่วยงานเก็บรวบรวมข้อมูลส่วนบุคคลของท่านเท่าที่จำเป็นต่อการบริหารจัดการระบบ ดังนี้
         </p>
@@ -299,7 +228,7 @@
         </ul>
       </div>
 
-      <div id="sec-3" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">3. วัตถุประสงค์และฐานกฎหมายในการประมวลผลข้อมูล</span> หน่วยงานเก็บรวบรวมและใช้ข้อมูลส่วนบุคคลของท่านเพื่อวัตถุประสงค์ดังต่อไปนี้
         </p>
@@ -312,7 +241,7 @@
         </p>
       </div>
 
-      <div id="sec-4" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">4. พื้นที่จัดเก็บ การรักษาความมั่นคงปลอดภัย และการเปิดเผยข้อมูล</span>
         </p>
@@ -322,19 +251,19 @@
         </ul>
       </div>
 
-      <div id="sec-5" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">5. ระยะเวลาในการจัดเก็บข้อมูล</span> หน่วยงานจะเก็บรักษาข้อมูลส่วนบุคคลของท่านไว้ <strong>ตลอดระยะเวลาที่ท่านปฏิบัติหน้าที่ในสังกัดองค์การบริหารส่วนจังหวัดภูเก็ตและยังคงสถานะผู้ใช้งานระบบ</strong> เมื่อท่านพ้นจากหน้าที่ โอนย้าย หรือยกเลิกการใช้งานระบบ หน่วยงานจะดำเนินการระงับสิทธิการเข้าถึง และลบหรือทำลายข้อมูลส่วนบุคคลของท่าน หรือทำให้เป็นข้อมูลที่ไม่สามารถระบุตัวตนได้ เว้นแต่กรณีที่มีความจำเป็นต้องเก็บรักษาไว้เพื่อการตรวจสอบย้อนหลังตามระเบียบงานสารบรรณหรือกฎหมายที่เกี่ยวข้อง
         </p>
       </div>
 
-      <div id="sec-6" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">6. สิทธิของเจ้าของข้อมูลส่วนบุคคล</span> ท่านมีสิทธิตามพระราชบัญญัติคุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 ได้แก่ สิทธิขอเข้าถึงและขอรับสำเนาข้อมูล สิทธิขอแก้ไขข้อมูลให้ถูกต้องเป็นปัจจุบัน สิทธิขอลบหรือทำลายข้อมูล สิทธิขอระงับการใช้ข้อมูล และสิทธิคัดค้านการประมวลผลข้อมูล โดยสามารถยื่นคำขอใช้สิทธิผ่านช่องทางติดต่อด้านล่างนี้
         </p>
       </div>
 
-      <div id="sec-7" class="section-block">
+      <div class="section-block">
         <p class="indent-p">
           <span class="inline-heading">7. ช่องทางการติดต่อผู้ดูแลระบบ</span> หากท่านมีข้อสงสัยหรือประสงค์ขอใช้สิทธิตามกฎหมาย สามารถติดต่อได้ที่
         </p>
@@ -349,11 +278,11 @@
           </div>
           <div class="contact-row">
             <span class="contact-label">โทรศัพท์:</span>
-            <span class="contact-value">083-2322821</span>
+            <span class="contact-value"><a href="tel:0832322821">083-2322821</a></span>
           </div>
           <div class="contact-row">
             <span class="contact-label">อีเมล:</span>
-            <span class="contact-value">arnonnot1994@gmail.com</span>
+            <span class="contact-value"><a href="mailto:arnonnot1994@gmail.com">arnonnot1994@gmail.com</a></span>
           </div>
         </div>
       </div>
